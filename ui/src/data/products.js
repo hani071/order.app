@@ -1,0 +1,51 @@
+/** 초기 상품 목록 (현실적인 부품명·가격) */
+export const INITIAL_PRODUCTS = [
+  {
+    id: 'cpu-1',
+    name: 'Intel Core i5-14400',
+    category: 'CPU',
+    price: 246000,
+    stock: 10,
+    image: '/images/cpu.jpg',
+  },
+  {
+    id: 'gpu-1',
+    name: 'GeForce RTX 4060 8GB',
+    category: 'GPU',
+    price: 459000,
+    stock: 5,
+    image: '/images/gpu.jpg',
+  },
+  {
+    id: 'ram-1',
+    name: 'DDR4 16GB (8GB×2)',
+    category: 'RAM',
+    price: 52000,
+    stock: 20,
+    image: '/images/ram.jpg',
+  },
+  {
+    id: 'ssd-1',
+    name: 'NVMe SSD 1TB',
+    category: 'SSD',
+    price: 89000,
+    stock: 15,
+    image: '/images/ssd.jpg',
+  },
+  {
+    id: 'mb-1',
+    name: 'ASUS B760M 메인보드',
+    category: '메인보드',
+    price: 189000,
+    stock: 8,
+    image: '/images/motherboard.jpg',
+  },
+  {
+    id: 'psu-1',
+    name: '80+ Gold 750W 파워',
+    category: '파워',
+    price: 119000,
+    stock: 12,
+    image: '/images/psu.jpg',
+  },
+]

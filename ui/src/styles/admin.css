@@ -1,0 +1,288 @@
+/* 관리자 — 파란색 네비·버튼 */
+.admin-sidebar__link,
+.admin-sidebar__sublink {
+  color: #374151;
+}
+
+.admin-sidebar__link:hover,
+.admin-sidebar__sublink:hover {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.admin-sidebar__link--active,
+.admin-sidebar__sublink--active {
+  color: #2563eb !important;
+  background: #dbeafe !important;
+  font-weight: 600;
+}
+
+.admin-main {
+  background: #f3f4f6;
+}
+
+.admin-dashboard__title {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+}
+
+/* 요약 카드 */
+.admin-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 1100px) {
+  .admin-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+.admin-summary__card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.admin-summary__icon {
+  font-size: 1.75rem;
+}
+
+.admin-summary__label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.admin-summary__value {
+  margin: 0.25rem 0 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* 2x2 위젯 그리드 */
+.admin-dashboard__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 1000px) {
+  .admin-dashboard__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.admin-panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  min-height: 280px;
+}
+
+.admin-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.admin-panel__header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.admin-panel__empty,
+.admin-panel__hint {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.admin-panel__hint {
+  margin-top: 0.75rem;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 0.65rem 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+}
+
+.admin-table th {
+  color: #6b7280;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-table__thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+
+.admin-table .product-image--fallback {
+  width: 40px;
+  height: 40px;
+  font-size: 0.6rem;
+}
+
+.admin-table__menu {
+  max-width: 200px;
+  line-height: 1.4;
+}
+
+.admin-table__actions {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.admin-table__muted {
+  color: #9ca3af;
+}
+
+/* 재고 상태 */
+.stock-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 100px;
+}
+
+.stock-status__bar {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.stock-status__fill {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+}
+
+.stock-status__fill--ok {
+  background: #2563eb;
+}
+
+.stock-status__fill--warn {
+  background: #f59e0b;
+}
+
+.stock-status__fill--out {
+  background: #ef4444;
+}
+
+.stock-status__label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.stock-status__label--ok {
+  color: #2563eb;
+}
+
+.stock-status__label--warn {
+  color: #d97706;
+}
+
+.stock-status__label--out {
+  color: #dc2626;
+}
+
+.stock-adjust {
+  display: flex;
+  gap: 0.35rem;
+}
+
+/* 버튼 크기·위험 */
+.btn--sm {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8rem;
+}
+
+.btn--danger {
+  background: #fff;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+}
+
+.btn--danger:disabled {
+  opacity: 0.5;
+}
+
+/* 주문 상태 배지 */
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.status-badge--received {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge--mfg {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* 페이지네이션 */
+.admin-pagination {
+  display: flex;
+  gap: 0.35rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.admin-pagination__item {
+  min-width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.admin-pagination__item--active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
